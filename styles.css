@@ -1,0 +1,253 @@
+/* Fonts */
+@font-face {
+    font-family: "Norse";
+    src: url("Norse-Bold.woff2") format("woff2"), url("Norse-Bold.woff") format("woff");
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+/*
+  Josh's Custom CSS Reset
+  https://www.joshwcomeau.com/css/custom-css-reset/
+*/
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+* {
+    margin: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        interpolate-size: allow-keywords;
+    }
+}
+
+body {
+    font-family: sans-serif;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    overflow-wrap: break-word;
+}
+
+p {
+    text-wrap: pretty;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    text-wrap: balance;
+}
+
+#root,
+#__next {
+    isolation: isolate;
+}
+
+/* Project CSS */
+:root {
+    --main-bg-color: #010510;
+    --secondary-bg-color: #0d1117;
+    --accent-color: #739A5D;
+    --input-bg-color: #262C36;
+    --input-border-color: #38404d;
+}
+
+#sign-up-form {
+    display: flex;
+    width: 100vw;
+    height: 100vh;
+}
+
+#left-div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    background-image: url("bg-img.jpg");
+    background-size: 100% auto;
+    width: 35%;
+}
+
+#right-div {
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+    width: 65%;
+}
+
+#right-div p {
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 32px;
+}
+
+#logo-div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(0, 0, 0, 0.5);
+    object-fit: contain;
+    width: 100%;
+    height: 200px;
+    margin-top: 25%;
+}
+
+#photo-cred {
+    color: white;
+    margin-bottom: 8px;
+}
+
+#photo-cred a {
+    color: white;
+}
+
+#odin-logo {
+    width: auto;
+    height: 100%;
+    padding: 16px;
+}
+
+h1 {
+    color: white;
+    font-family: "Norse";
+    font-size: 128px;
+}
+
+#top-div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: var(--main-bg-color);
+    width: 100%;
+    height: 35%;
+    padding: 64px;
+    padding-right: 256px;
+}
+
+#middle-div {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background-color: var(--secondary-bg-color);
+    width: 100%;
+    height: 30%;
+    padding: 0 64px;
+}
+
+form {
+    color: white;
+    padding-top: 24px;
+}
+
+legend {
+    position: relative;
+    font-size: 20px;
+    font-weight: bold;
+    bottom: 16px;
+}
+
+.form-row {
+    display: flex;
+    gap: 64px;
+}
+
+.form-cell {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.form-row:last-of-type>.form-cell {
+    margin-bottom: 0;
+}
+
+label {
+    font-size: 10px;
+    letter-spacing: 1px;
+    margin-bottom: 4px;
+    margin-left: 4px;
+}
+
+input {
+    all: unset;
+    color: white;
+    background-color: var(--input-bg-color);
+    border: 1px solid red;
+    border-radius: 5px;
+    padding: 4px 8px;
+}
+
+input:placeholder-shown {
+    border: 1px solid var(--input-border-color);
+}
+
+input:focus {
+    border: 1px solid dodgerblue;
+}
+
+input:valid {
+    border: 1px solid lime;
+}
+
+button {
+    all: unset;
+    position: absolute;
+    cursor: pointer;
+    color: white;
+    background-color: var(--accent-color);
+    border-radius: 5px;
+    padding: 8px 24px;
+    top: 115%;
+}
+
+#bottom-div {
+    background-color: var(--main-bg-color);
+    width: 100%;
+    height: 35%;
+}
+
+#bottom-div p {
+    font-size: 16px;
+    margin-top: 112px;
+    margin-left: 64px;
+}
+
+#bottom-div a {
+    color: var(--accent-color);
+    text-decoration: none;
+}
